@@ -1,0 +1,272 @@
+[
+  {
+    "key": "innova-crysta",
+    "model": "Toyota Innova Hycross",
+    "file": "innova-crysta.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Zenix_2.0_v.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Ethan Llamas",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "kia-carens",
+    "model": "Kia Carens",
+    "file": "kia-carens.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:KIA_CARENS_(RP)_China.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Dinkun Chen",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "corolla-altis",
+    "model": "Toyota Corolla Altis",
+    "file": "corolla-altis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Altis_X_001.jpg",
+    "licence": "CC0",
+    "attribution": "JustAnotherCarDesigner",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "honda-city",
+    "model": "Honda City",
+    "file": "honda-city.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Honda_City_(fifth_generation)_facelift.jpg",
+    "licence": "CC BY 2.0",
+    "attribution": "Jason Lawrence from New York",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "bmw-5-series",
+    "model": "BMW 5 Series",
+    "file": "bmw-5-series.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BMW_5_SERIES_(G30)_HONG_KONG.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Dinkun Chen",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "maruti-dzire",
+    "model": "Maruti Suzuki Dzire",
+    "file": "maruti-dzire.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Dzire_VXi_VVT_-_Subcompact_Car_-_Kolkata_2018-01-17_7574.JPG",
+    "licence": "CC BY 3.0",
+    "attribution": "Biswarup Ganguly",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "hyundai-aura",
+    "model": "Hyundai Aura",
+    "file": "hyundai-aura.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Aura_Front.png",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Auto Zuto",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "tata-tiago",
+    "model": "Tata Tiago",
+    "file": "tata-tiago.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Tiago_(117).JPG",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "El monty",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "hyundai-i20",
+    "model": "Hyundai i20",
+    "file": "hyundai-i20.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_i20_1.4_Plus_2020_(49848492457).jpg",
+    "licence": "CC BY-SA 2.0",
+    "attribution": "RL GNZLZ from Chile",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "maruti-swift",
+    "model": "Maruti Suzuki Swift",
+    "file": "maruti-swift.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Vauxford",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "maruti-baleno",
+    "model": "Maruti Suzuki Baleno",
+    "file": "maruti-baleno.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Baleno_Alpha_(India)_front_view.jpg",
+    "licence": "CC BY 3.0",
+    "attribution": "Milind Kwatra",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "maruti-brezza",
+    "model": "Maruti Suzuki Brezza",
+    "file": "maruti-brezza.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2016_Suzuki_Vitara_Brezza_ZDi%2B_1.3_YFB1S_(20160821).jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "オーバードライブ83",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "hyundai-creta",
+    "model": "Hyundai Creta",
+    "file": "hyundai-creta.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HYUNDAI_CRETA_,_iX25_(SU2)_China_(1).jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Dinkun Chen",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "kia-seltos",
+    "model": "Kia Seltos",
+    "file": "kia-seltos.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kia_Seltos_(SP3)_IMG_7812.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Alexander Migl",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "ktm-390-duke",
+    "model": "KTM 390 Duke",
+    "file": "ktm-390-duke.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_KTM_Duke_390_with_Crazy_Iron_cage,_Oct_2026_05.jpg",
+    "licence": "CC0",
+    "attribution": "Retired electrician",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "maruti-ertiga",
+    "model": "Maruti Suzuki Ertiga",
+    "file": "maruti-ertiga.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Ertiga(2).jpg",
+    "licence": "CC0",
+    "attribution": "Akashpbrahmavar",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "mahindra-xuv700",
+    "model": "Mahindra XUV700",
+    "file": "mahindra-xuv700.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2021_Mahindra_XUV700_2.2_AX7_(India)_front_view.png",
+    "licence": "CC BY 3.0",
+    "attribution": "DriveSpark",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "tata-nexon-ev",
+    "model": "Tata Nexon",
+    "file": "tata-nexon-ev.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2018_Tata_Nexon_XM.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Vauxford",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "mahindra-bolero-pikup",
+    "model": "Mahindra Bolero Camper",
+    "file": "mahindra-bolero-pikup.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_Bolero_Camper_double-cab_truck_in_Pakxe_Laos.jpg",
+    "licence": "CC BY-SA 3.0",
+    "attribution": "Ilya Plekhanov",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "tata-ace",
+    "model": "Tata Ace",
+    "file": "tata-ace.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Ace,_Korle-Klottey_(P1100226).jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Matti Blume",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "hyundai-grand-i10-nios",
+    "model": "Hyundai Grand i10 Nios",
+    "file": "hyundai-grand-i10-nios.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_front_view_in_Brunei.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "AIMHO'S REBELLION 8490s",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "re-himalayan-450",
+    "model": "Royal Enfield Himalayan",
+    "file": "re-himalayan-450.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Himalayan_DB2K5442.jpg",
+    "licence": "CC0",
+    "attribution": "Ashley Pomeroy",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "re-classic-350",
+    "model": "Royal Enfield Classic 350",
+    "file": "re-classic-350.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Classic_350_-_Gran_Via_-_Madrid_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Javier Perez Montes",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "re-hunter-350",
+    "model": "Royal Enfield Hunter 350",
+    "file": "re-hunter-350.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hunter_350_side_view_India_Model.png",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Pintu dasaundhi",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "bajaj-pulsar-220f",
+    "model": "Bajaj Pulsar 220F",
+    "file": "bajaj-pulsar-220f.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pulsar_220_new_model.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Ronju017",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "mercedes-e-class",
+    "model": "Mercedes-Benz E-Class",
+    "file": "mercedes-e-class.jpg",
+    "source_url": "https://www.pexels.com/photo/24589164/",
+    "licence": "Pexels License",
+    "attribution": "Luke Miller (Pexels)",
+    "verified_by": "Client",
+    "verified_on": "2026-11-26"
+  },
+  {
+    "key": "audi-q2",
+    "model": "Audi Q2",
+    "file": "audi-q2.jpg",
+    "source_url": "https://www.pexels.com/photo/10880167/",
+    "licence": "Pexels License",
+    "attribution": "Pexels",
+    "verified_by": "Client",
+    "verified_on": "2026-11-26"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "key": "bike",
+    "model": "motorcycle rental shop",
+    "file": "bike.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2017-08-03_Vespa_Rent_motorcycle_rental,_Albufeira.JPG",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope.\n\n\n\n This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.\nYou are free:\nto share – to copy, distribute and transmit the work\nto remix – to adapt the work\nUnder the following conditions:\nattribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nshare alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "corporate",
+    "model": "corporate office building car park",
+    "file": "corporate.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:South_Av_Corporate_Park_SI_td_(2025-07-28)_024.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "Tdorante10",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "hotel",
+    "model": "resort hotel swimming pool India",
+    "file": "hotel.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ideal_Beach_Resort_Pool_Mahabalipuram_Sep22_R16_06310.jpg",
+    "licence": "CC BY-SA 4.0",
+    "attribution": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "verified_by": "",
+    "verified_on": ""
+  },
+  {
+    "key": "rental",
+    "model": "car hire handing over keys",
+    "file": "rental.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1979_Hyundai_Pony.jpg",
+    "licence": "CC BY-SA 2.0",
+    "attribution": "skinnylawyer",
+    "verified_by": "",
+    "verified_on": ""
+  }
+]

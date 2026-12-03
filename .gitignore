@@ -1,0 +1,10 @@
+node_modules
+dist
+server/data
+__pycache__
+.venv
+models/
+android_package/
+export_for_android.py
+mobile_app/
+docs/*.md
